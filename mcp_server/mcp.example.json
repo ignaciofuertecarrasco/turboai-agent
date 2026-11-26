@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "turboai": {
+      "command": "python",
+      "args": ["mcp_server/turboai_mcp.py"],
+      "env": {"TURBOAI_CORE": "/path/to/TurboAI"}
+    }
+  }
+}
